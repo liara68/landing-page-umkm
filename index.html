@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kue Senja - toko kue dan roti artisan buatan rumahan dengan bahan pilihan.">
+  <title>Kue Senja | Kue & Roti Artisan</title>
+
+  <!-- Font: Playfair Display (judul) + Poppins (teks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">Kue<span>Senja</span></a>
+
+      <!-- Menu navigasi (di mobile berubah jadi menu dropdown) -->
+      <nav class="nav-menu" id="navMenu" aria-label="Menu utama">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang Kami</a></li>
+          <li><a href="#produk" class="nav-link">Produk</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+        <a href="#kontak" data-wa class="btn btn-primary nav-cta" target="_blank" rel="noopener">Hubungi Kami</a>
+      </nav>
+
+      <!-- Tombol hamburger (hanya tampil di mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <span class="eyebrow">Kue &amp; Roti Artisan</span>
+          <h1>Manisnya Rumah, <em>Hangatnya</em> Setiap Gigitan</h1>
+          <p>Kami membuat kue dan roti dengan bahan pilihan, resep keluarga, dan dipanggang segar setiap hari untuk momen spesial Anda.</p>
+          <div class="hero-buttons">
+            <a href="#produk" class="btn btn-primary">Lihat Produk</a>
+            <a href="#kontak" data-wa class="btn btn-outline" target="_blank" rel="noopener">Hubungi Kami</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>500+</strong><span>Pelanggan puas</span></li>
+            <li><strong>4.9</strong><span>Rating rata-rata</span></li>
+            <li><strong>100%</strong><span>Bahan alami</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-image reveal delay-1">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80"
+               alt="Roti artisan segar dari oven" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TENTANG KAMI ================= -->
+    <section class="section about" id="tentang">
+      <div class="container about-inner">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80"
+               alt="Proses membuat kue di dapur" loading="lazy">
+        </div>
+        <div class="about-text reveal delay-1">
+          <span class="eyebrow">Tentang Kami</span>
+          <h2>Berawal dari Dapur Kecil, Dibuat dengan Cinta</h2>
+          <p>Kue Senja berdiri pada 2020 dari dapur rumah sederhana. Berawal dari pesanan teman dan tetangga, kini kami melayani ratusan pelanggan yang percaya pada rasa dan kualitas kami.</p>
+          <p>Setiap produk kami buat dalam jumlah terbatas agar selalu segar, tanpa bahan pengawet, dan dengan resep yang terus kami sempurnakan.</p>
+          <ul class="check-list">
+            <li>Dipanggang segar setiap hari</li>
+            <li>Tanpa pengawet buatan</li>
+            <li>Bisa custom untuk acara spesial</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUK ================= -->
+    <section class="section products" id="produk">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Produk Kami</span>
+          <h2>Pilihan Favorit Pelanggan</h2>
+          <p>Klik tombol pesan untuk langsung memesan lewat WhatsApp.</p>
+        </div>
+
+        <div class="product-grid">
+          <!-- Setiap card produk: gambar, nama, deskripsi, harga, tombol pesan -->
+          <article class="card reveal">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Kue cokelat" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Choco Fudge Cake</h3>
+              <p>Kue cokelat lembut dengan lapisan ganache premium.</p>
+              <div class="card-foot">
+                <span class="price">Rp 185.000</span>
+                <a href="#kontak" class="btn btn-sm" data-wa data-product="Choco Fudge Cake" target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal delay-1">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Croissant" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Butter Croissant</h3>
+              <p>Berlapis renyah di luar, lembut dan harum mentega di dalam.</p>
+              <div class="card-foot">
+                <span class="price">Rp 22.000</span>
+                <a href="#kontak" class="btn btn-sm" data-wa data-product="Butter Croissant" target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal delay-2">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80" alt="Cupcake" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Cupcake Box (6 pcs)</h3>
+              <p>Aneka rasa dengan topping cantik, cocok untuk hampers.</p>
+              <div class="card-foot">
+                <span class="price">Rp 95.000</span>
+                <a href="#kontak" class="btn btn-sm" data-wa data-product="Cupcake Box (6 pcs)" target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal delay-3">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Roti sourdough" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Sourdough Loaf</h3>
+              <p>Roti fermentasi alami dengan kerak renyah dan tekstur kenyal.</p>
+              <div class="card-foot">
+                <span class="price">Rp 55.000</span>
+                <a href="#kontak" class="btn btn-sm" data-wa data-product="Sourdough Loaf" target="_blank" rel="noopener">Pesan</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KEUNGGULAN ================= -->
+    <section class="section features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Kenapa Kami</span>
+          <h2>Keunggulan Kue Senja</h2>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature reveal">
+            <div class="icon">
+              <!-- Ikon bintang -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.5 7 .9-5.1 4.9 1.3 7L12 17.8 5.8 21.3l1.3-7L2 9.4l7-.9z"/></svg>
+            </div>
+            <h3>Kualitas Terbaik</h3>
+            <p>Bahan segar pilihan tanpa pengawet, dengan standar rasa yang selalu konsisten.</p>
+          </div>
+
+          <div class="feature reveal delay-1">
+            <div class="icon">
+              <!-- Ikon koin -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5c0-1 1.1-1.7 2.5-1.7s2.5.7 2.5 1.7-1.1 1.5-2.5 1.9-2.5.9-2.5 1.9 1.1 1.7 2.5 1.7 2.5-.7 2.5-1.7"/></svg>
+            </div>
+            <h3>Harga Terjangkau</h3>
+            <p>Rasa premium dengan harga ramah di kantong, tersedia paket hemat untuk acara.</p>
+          </div>
+
+          <div class="feature reveal delay-2">
+            <div class="icon">
+              <!-- Ikon hati -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 10c0 5.8-8 11-8 11z"/></svg>
+            </div>
+            <h3>Pelayanan Ramah</h3>
+            <p>Siap membantu memilih menu dan mengatur pesanan sesuai kebutuhan Anda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONI ================= -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Testimoni</span>
+          <h2>Kata Pelanggan Kami</h2>
+        </div>
+
+        <div class="testi-grid">
+          <figure class="testi reveal">
+            <div class="stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <blockquote>Kue ulang tahun anak saya enak sekali dan tampilannya cantik. Semua tamu menanyakan belinya di mana!</blockquote>
+            <figcaption><span class="avatar">R</span><div><strong>Rina Handayani</strong><small>Ibu rumah tangga</small></div></figcaption>
+          </figure>
+
+          <figure class="testi reveal delay-1">
+            <div class="stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <blockquote>Croissant-nya juara, renyah dan wangi mentega. Pengiriman tepat waktu dan kemasannya rapi.</blockquote>
+            <figcaption><span class="avatar">B</span><div><strong>Bagas Pratama</strong><small>Karyawan swasta</small></div></figcaption>
+          </figure>
+
+          <figure class="testi reveal delay-2">
+            <div class="stars" aria-label="Rating 5 dari 5">★★★★★</div>
+            <blockquote>Sudah langganan cupcake untuk hampers kantor. Rasa konsisten, harga masuk akal, adminnya ramah.</blockquote>
+            <figcaption><span class="avatar">S</span><div><strong>Sinta Maharani</strong><small>HR Manager</small></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KONTAK ================= -->
+    <section class="section contact" id="kontak">
+      <div class="container contact-inner">
+        <div class="contact-text reveal">
+          <span class="eyebrow">Kontak</span>
+          <h2>Siap Memesan? Hubungi Kami</h2>
+          <p>Konsultasikan kebutuhan kue Anda. Kami balas secepat mungkin pada jam operasional.</p>
+          <a href="#" data-wa class="btn btn-primary btn-lg" target="_blank" rel="noopener">Chat via WhatsApp</a>
+        </div>
+
+        <ul class="contact-list reveal delay-1">
+          <li>
+            <span class="c-label">WhatsApp</span>
+            <a href="#" data-wa-text target="_blank" rel="noopener">+62 812-3456-7890</a>
+          </li>
+          <li>
+            <span class="c-label">Alamat</span>
+            <span>Jl. Melati No. 12, Depok, Jawa Barat</span>
+          </li>
+          <li>
+            <span class="c-label">Email</span>
+            <a href="mailto:halo@kuesenja.com">halo@kuesenja.com</a>
+          </li>
+          <li>
+            <span class="c-label">Instagram</span>
+            <a href="https://instagram.com/kuesenja" target="_blank" rel="noopener">@kuesenja</a>
+          </li>
+          <li>
+            <span class="c-label">Jam Buka</span>
+            <span>Senin - Sabtu, 08.00 - 18.00 WIB</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">Kue<span>Senja</span></a>
+      <nav aria-label="Menu footer">
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#produk">Produk</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <p>&copy; <span id="year">2025</span> Kue Senja. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
