@@ -6,7 +6,7 @@
 const CONFIG = {
   // Nomor WhatsApp format internasional TANPA tanda + , spasi, atau strip.
   // Contoh: 0812-3456-7890  ->  6281234567890
-  phone: '6281234567890',
+  phone: '0895616790080',
   businessName: 'Kue Senja',
   defaultMessage: 'Halo Kue Senja, saya ingin bertanya tentang produk Anda.'
 };
@@ -32,8 +32,8 @@ document.querySelectorAll('[data-wa]').forEach(el => {
 // Tampilkan nomor yang bisa diklik di bagian kontak (format dibuat dari CONFIG.phone)
 document.querySelectorAll('[data-wa-text]').forEach(el => {
   el.href = buildWhatsAppLink();
-  const n = CONFIG.phone.replace(/^62/, '0');            // 6281234567890 -> 081234567890
-  el.textContent = n.replace(/(\d{4})(\d{4})(\d+)/, '$1-$2-$3'); // 0812-3456-7890
+  const n = CONFIG.phone.replace(/^62/, '0');            // 0895616790080 -> 0895616790080
+  el.textContent = n.replace(/(\d{4})(\d{4})(\d+)/, '$1-$2-$3'); // 0895616790080
 });
 
 
