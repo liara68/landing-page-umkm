@@ -7,12 +7,12 @@
 
 /* ---------- 1. VARIABEL WARNA & UKURAN (ubah di sini untuk ganti tema) ---------- */
 :root {
-  --cream: #faf6ef;
+  --cream: #faf6ef;   /*latar halaman */
   --white: #ffffff;
-  --beige: #efe5d3;
-  --brown-light: #c9a27e;
-  --brown: #a67b5b;
-  --brown-dark: #5c4033;
+  --beige: #efe5d3;   /*latar section selang-seling*/
+  --brown-light: #e7ba91;
+  --brown: #a67b5b;     /*warna aksen: tombol,harga*/
+  --brown-dark: #563a2d;  /*judul dan latar kontak*/
   --text: #3d3028;
   --muted: #7a6b5e;
 

@@ -6,7 +6,7 @@
 const CONFIG = {
   // Nomor WhatsApp format internasional TANPA tanda + , spasi, atau strip.
   // Contoh: 0812-3456-7890  ->  6281234567890
-  phone: '6281234567890',
+  phone: '6282375746260',
   businessName: 'Kue Senja',
   defaultMessage: 'Halo Kue Senja, saya ingin bertanya tentang produk Anda.'
 };
